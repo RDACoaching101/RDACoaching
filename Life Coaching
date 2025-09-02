@@ -1,0 +1,247 @@
+import React from "react";
+
+// Simple, single‑file React landing page.
+// TailwindCSS classes are used for styling.
+
+export default function RDACoaching() {
+  return (
+    <main className="min-h-screen bg-[#FAF7F2] text-zinc-900">
+      {/* Nav */}
+      <header className="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/60 border-b border-zinc-200">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+          <a href="#top" className="font-extrabold tracking-tight text-xl">RDA Coaching</a>
+          <nav className="hidden md:flex gap-6 text-sm font-medium">
+            <a href="#story" className="hover:opacity-80">My Story</a>
+            <a href="#offer" className="hover:opacity-80">What I Offer</a>
+            <a href="#process" className="hover:opacity-80">How It Works</a>
+            <a href="#faq" className="hover:opacity-80">FAQ</a>
+          </nav>
+          <div className="flex items-center gap-3">
+            <a href="#apply" className="rounded-2xl bg-black text-white px-4 py-2 text-sm font-semibold shadow-sm hover:shadow-md">Apply Free</a>
+            <a href="#contact" className="rounded-2xl border border-zinc-300 px-4 py-2 text-sm font-semibold hover:bg-white">Contact</a>
+          </div>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <section id="top" className="relative">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 grid lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7">
+            <p className="inline-block rounded-full bg-white/70 border border-zinc-200 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider">Beta mentorship • Free spots limited</p>
+            <h1 className="mt-4 text-4xl/tight sm:text-5xl/tight font-extrabold tracking-tight">
+              From <span className="underline decoration-amber-400 decoration-4 underline-offset-4">rock bottom</span> to rebuilt —
+              let’s do it together.
+            </h1>
+            <p className="mt-5 text-lg text-zinc-700 max-w-2xl">
+              I help disciplined, faith‑grounded performers get unstuck and move with purpose — through mindset, habits, and
+              weekly accountability. Launching the full mentorship early next year. Grab a <span className="font-semibold">free beta spot</span> to build results and case studies.
+            </p>
+            <div className="mt-8 flex flex-col sm:flex-row gap-3">
+              <a href="#apply" className="inline-flex items-center justify-center rounded-2xl bg-black text-white px-6 py-3 font-semibold shadow-sm hover:shadow-md">
+                Apply for Free Mentorship
+              </a>
+              <a href="https://discord.gg/" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center rounded-2xl border border-zinc-300 bg-white px-6 py-3 font-semibold hover:bg-white/80">
+                Join the Discord
+              </a>
+            </div>
+            <div className="mt-6 text-sm text-zinc-600">
+              <ul className="list-disc pl-5 space-y-1">
+                <li>1:1 coaching calls • tailored action plan • weekly check‑ins</li>
+                <li>Faith‑informed coaching available upon request</li>
+                <li>Designed for traders, creators, and young pros chasing consistency</li>
+              </ul>
+            </div>
+          </div>
+          <div className="lg:col-span-5">
+            <div className="relative aspect-[4/5] rounded-3xl bg-gradient-to-br from-white to-amber-50 border border-amber-100 shadow-sm p-6">
+              <div className="absolute inset-0 rounded-3xl ring-1 ring-inset ring-amber-200/60" />
+              <div className="relative h-full w-full flex flex-col justify-between">
+                <blockquote className="text-zinc-800 text-lg leading-relaxed">
+                  “I finally learned to love myself no matter what others thought of me… we rebuilt my life from rock bottom and I haven’t been this at peace with myself.”
+                </blockquote>
+                <div className="text-sm text-zinc-600">
+                  — Ryan D., Coach & Founder, Market Maulers Community
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Story */}
+      <section id="story" className="border-t border-zinc-200 bg-white/60">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">My Story</h2>
+          <div className="mt-6 grid lg:grid-cols-12 gap-10">
+            <div className="lg:col-span-7 text-zinc-700 leading-relaxed space-y-4">
+              <p>
+                Two years ago, my life hit a wall. What should have been an ending became the moment God and His Son Jesus
+                turned everything around. I stopped living for others’ expectations and rebuilt from the ground up —
+                discipline, honesty, service.
+              </p>
+              <p>
+                Since then I’ve led a growing community, sharpened routines (4:30 AM wake‑ups, gym, deep work), and coached
+                peers through setbacks toward consistency. I’m not here with theory — I’m here with battle‑tested habits,
+                compassion, and standards.
+              </p>
+            </div>
+            <aside className="lg:col-span-5">
+              <div className="rounded-2xl border border-zinc-200 bg-[#FFFBF5] p-6 shadow-sm">
+                <h3 className="font-bold">Credibility at a Glance</h3>
+                <ul className="mt-3 space-y-2 text-sm text-zinc-700">
+                  <li>• Founder, Market Maulers Discord (300+ members)</li>
+                  <li>• Proven results turning slumps into systems and wins</li>
+                  <li>• Faith‑aligned, practical, no‑fluff coaching</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      {/* Offerings */}
+      <section id="offer" className="border-t border-zinc-200">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">What I Offer</h2>
+          <div className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              {
+                title: "1:1 Coaching Calls",
+                body: "Weekly or bi‑weekly sessions focused on clarity, action, and accountability.",
+              },
+              {
+                title: "Mindset & Discipline",
+                body: "Build the muscle: boundaries, routines, self‑talk, and stress resilience.",
+              },
+              {
+                title: "Habits & Systems",
+                body: "Custom daily/weekly systems that fit your life and keep you consistent.",
+              },
+              {
+                title: "Trading Mindset (Optional)",
+                body: "Detach from outcomes, manage emotions, and follow process over PnL.",
+              },
+              {
+                title: "Fitness & Routine",
+                body: "Morning routines, workout structure, and simple nutrition guardrails.",
+              },
+              {
+                title: "Career & Focus",
+                body: "Prioritization, deep‑work blocks, and goal setting that compounds.",
+              },
+            ].map((card) => (
+              <div key={card.title} className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+                <h3 className="font-bold">{card.title}</h3>
+                <p className="mt-2 text-sm text-zinc-700">{card.body}</p>
+              </div>
+            ))}
+          </div>
+
+          {/* Packages */}
+          <div className="mt-12 grid lg:grid-cols-2 gap-6">
+            <div className="rounded-2xl border border-amber-300 bg-amber-50 p-6 shadow-sm">
+              <h3 className="text-xl font-extrabold">Beta Mentorship — Free</h3>
+              <p className="mt-2 text-sm text-zinc-700">
+                Limited spots to build case studies before the full launch. Expect weekly calls, a tailored plan, and
+                high‑touch accountability. In exchange, you commit to the work and share a testimonial if you get results.
+              </p>
+              <a href="#apply" className="mt-4 inline-block rounded-xl bg-black text-white px-5 py-3 text-sm font-semibold">Apply Now</a>
+            </div>
+            <div className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+              <h3 className="text-xl font-extrabold">Core Mentorship — Coming Soon</h3>
+              <p className="mt-2 text-sm text-zinc-700">
+                Launching early next year. Designed for 12 weeks of focused change: strategy, execution, and review cycles.
+                Join the waitlist to get first access and founding‑member pricing.
+              </p>
+              <a href="#contact" className="mt-4 inline-block rounded-xl border border-zinc-300 bg-white px-5 py-3 text-sm font-semibold hover:bg-white/80">Join Waitlist</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Process */}
+      <section id="process" className="border-t border-zinc-200 bg-white/60">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">How It Works</h2>
+          <ol className="mt-8 grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+            {[
+              { n: 1, t: "Apply", d: "Tell me about your goals, challenges, and commitment level." },
+              { n: 2, t: "Fit Call", d: "Quick call to confirm we’re a match and set expectations." },
+              { n: 3, t: "Plan", d: "We co‑create a simple, powerful plan for the next 4–12 weeks." },
+              { n: 4, t: "Execute", d: "You run weekly sprints with check‑ins and real accountability." },
+              { n: 5, t: "Review", d: "Measure, refine, and stack wins into lasting identity change." },
+            ].map((s) => (
+              <li key={s.n} className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+                <div className="h-8 w-8 rounded-full bg-black text-white grid place-items-center font-bold">{s.n}</div>
+                <h3 className="mt-3 font-bold">{s.t}</h3>
+                <p className="mt-1 text-sm text-zinc-700">{s.d}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Testimonials (placeholders) */}
+      <section id="testimonials" className="border-t border-zinc-200">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">What People Say</h2>
+          <div className="mt-8 grid md:grid-cols-2 gap-6">
+            {[1,2].map((i) => (
+              <figure key={i} className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+                <blockquote className="text-zinc-800">“Replace this with a real client win from the beta.”</blockquote>
+                <figcaption className="mt-3 text-sm text-zinc-600">— Client Name, Role</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Apply / Contact */}
+      <section id="apply" className="border-t border-zinc-200 bg-white/60">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Apply for the Free Beta</h2>
+          <p className="mt-2 text-zinc-700">Fill this out and I’ll reach out if it’s a fit.</p>
+          <form className="mt-6 grid gap-4">
+            <input required className="rounded-xl border border-zinc-300 bg-white px-4 py-3" placeholder="Full name" />
+            <input required type="email" className="rounded-xl border border-zinc-300 bg-white px-4 py-3" placeholder="Email" />
+            <input className="rounded-xl border border-zinc-300 bg-white px-4 py-3" placeholder="Discord @handle (optional)" />
+            <textarea required className="rounded-xl border border-zinc-300 bg-white px-4 py-3 min-h-[120px]" placeholder="What’s your #1 goal in the next 90 days? What’s in your way?" />
+            <button type="button" className="rounded-2xl bg-black text-white px-6 py-3 font-semibold w-fit">Submit (dummy)</button>
+            <p className="text-xs text-zinc-500">This demo button doesn’t send anything. Hook it up to a form tool (Tally, Typeform, Airtable) or your email.</p>
+          </form>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="border-t border-zinc-200">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+          <div className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+            <div className="grid md:grid-cols-2 gap-6 items-center">
+              <div>
+                <h2 className="text-2xl font-extrabold tracking-tight">Get in Touch</h2>
+                <p className="mt-2 text-sm text-zinc-700">Questions, collaborations, or waitlist — reach out anytime.</p>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                <a href="mailto:coach@yourdomain.com" className="rounded-2xl border border-zinc-300 bg-white px-5 py-3 text-sm font-semibold hover:bg-white/80">coach@yourdomain.com</a>
+                <a href="https://discord.gg/" target="_blank" rel="noreferrer" className="rounded-2xl bg-black text-white px-5 py-3 text-sm font-semibold">Discord</a>
+                <a href="#apply" className="rounded-2xl bg-zinc-900 text-white px-5 py-3 text-sm font-semibold">Apply Free</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-zinc-200 bg-white/60">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 text-sm text-zinc-600 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p>© {new Date().getFullYear()} RDA Coaching. All rights reserved.</p>
+          <div className="flex gap-4">
+            <a href="#story" className="hover:opacity-80">Story</a>
+            <a href="#offer" className="hover:opacity-80">Offer</a>
+            <a href="#apply" className="hover:opacity-80">Apply</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  );
+}
